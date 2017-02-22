@@ -9,5 +9,10 @@ Para baixar o programa compilado para a placa é necessário instalar o AVR Ecli
 
 Para utilizar o Eclipse Neon a versão de Java necessária é a JDK 8, que pode ser baixado aqui: [JDK 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 
+## Módulo AquaruimPump
 
+Primeiro módulo desenvolvido para controle de uma bomba para aquario. Pode see utilizado tanto para circulação de agua que para dosagem de produtos.
+
+Código fonte: 
+Dependência: 
 
